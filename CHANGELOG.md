@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.6](https://github.com/willsoto/commitlint-java/compare/v1.0.5...v1.0.6) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.google.errorprone:error_prone_core to v2.53.0 ([750b34c](https://github.com/willsoto/commitlint-java/commit/750b34c1a87ac9c3087110394f1f62f6e51b5d5b))
+* **deps:** update dependency org.apache.maven:maven-plugin-api to v3.10.1 ([579327c](https://github.com/willsoto/commitlint-java/commit/579327cd34b402d3968593ca10868033b012cf63))
+* **deps:** update dependency org.apache.maven:maven-plugin-api to v3.10.2 ([f2b0ae4](https://github.com/willsoto/commitlint-java/commit/f2b0ae4910e244e3f85072d91d12508009f49953))
+
 ## [1.0.5](https://github.com/willsoto/commitlint-java/compare/v1.0.4...v1.0.5) (2026-11-10)
 
 
